@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Generate Product Description</h2>
+    <form method="POST" action="{% url 'generate_description' %}">
+        {% csrf_token %}
+        <label>Enter Product Name:</label><br>
+        <input type="text" name="product_name" required><br><br>
+
+        <label>Enter desired tone/style (optional):</label><br>
+        <input type="text" name="tone" placeholder="e.g., playful, formal, persuasive"><br><br>
+
+        <!-- <label>Enter Product Details:</label><br>
+        <textarea name="product_details" rows="4" cols="40" required></textarea><br><br> -->
+
+        <button type="submit">Generate</button>
+    </form>
+     {% if desc %}
+        <h3>Generated Descriptions:</h3>
+        <ul>
+            {% for d in desc %}
+                <li>{{ d|safe }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>

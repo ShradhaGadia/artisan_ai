@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Handwoven Cotton Scarf",
+    "category": "Clothing",
+    "material": "Cotton",
+    "base_price": 400,
+    "description": "A lightweight scarf handwoven with traditional patterns."
+  },
+  {
+    "id": 2,
+    "title": "Clay Water Pot",
+    "category": "Home",
+    "material": "Clay",
+    "base_price": 250,
+    "description": "Traditional handmade clay pot that keeps water naturally cool."
+  },
+  {
+    "id": 3,
+    "title": "Bamboo Basket",
+    "category": "Home",
+    "material": "Bamboo",
+    "base_price": 350,
+    "description": "Eco-friendly basket woven from sustainable bamboo."
+  },
+  {
+    "id": 4,
+    "title": "Wooden Spice Box",
+    "category": "Kitchen",
+    "material": "Wood",
+    "base_price": 600,
+    "description": "Hand-carved wooden spice box with 6 compartments."
+  },
+  {
+    "id": 5,
+    "title": "Terracotta Planter",
+    "category": "Garden",
+    "material": "Terracotta",
+    "base_price": 300,
+    "description": "Rustic terracotta pot for indoor and outdoor plants."
+  },
+  {
+    "id": 6,
+    "title": "Handmade Jute Bag",
+    "category": "Accessories",
+    "material": "Jute",
+    "base_price": 500,
+    "description": "Durable jute tote bag with hand-painted floral design."
+  },
+  {
+    "id": 7,
+    "title": "Woolen Shawl",
+    "category": "Clothing",
+    "material": "Wool",
+    "base_price": 1200,
+    "description": "Soft and warm shawl woven by local artisans."
+  },
+  {
+    "id": 8,
+    "title": "Brass Oil Lamp",
+    "category": "Decor",
+    "material": "Brass",
+    "base_price": 800,
+    "description": "Polished brass oil lamp for traditional decor."
+  },
+  {
+    "id": 9,
+    "title": "Hand-painted Ceramic Mug",
+    "category": "Kitchen",
+    "material": "Ceramic",
+    "base_price": 350,
+    "description": "Colorful ceramic mug hand-painted with folk art."
+  },
+  {
+    "id": 10,
+    "title": "Leather Journal",
+    "category": "Stationery",
+    "material": "Leather",
+    "base_price": 700,
+    "description": "Rustic leather-bound journal with handmade paper."
+  },
+  {
+    "id": 11,
+    "title": "Silk Cushion Cover",
+    "category": "Home",
+    "material": "Silk",
+    "base_price": 450,
+    "description": "Vibrant cushion cover made from handwoven silk fabric."
+  },
+  {
+    "id": 12,
+    "title": "Stone Bead Necklace",
+    "category": "Jewelry",
+    "material": "Stone",
+    "base_price": 650,
+    "description": "Necklace crafted from semi-precious stone beads."
+  }
+]
