@@ -1,32 +1,70 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Product Description Generator</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
-    <h2>Generate Product Description</h2>
-    <form method="POST" action="{% url 'generate_description' %}">
-        {% csrf_token %}
-        <label>Enter Product Name:</label><br>
-        <input type="text" name="product_name" required><br><br>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="app-title">Generate Product Description</h2>
+            <form method="POST" action="{% url 'generate_description' %}">
+                {% csrf_token %}
+                <label>Enter Product Name:</label>
+                <input type="text" name="product_name" required>
 
-        <label>Enter desired tone/style (optional):</label><br>
-        <input type="text" name="tone" placeholder="e.g., playful, formal, persuasive"><br><br>
+                <label>Enter Price (optional):</label>
+                <input type="number" name="price">
 
-        <!-- <label>Enter Product Details:</label><br>
-        <textarea name="product_details" rows="4" cols="40" required></textarea><br><br> -->
+                <label>Target Audience (optional):</label>
+                <input type="text" name="audience">
 
-        <button type="submit">Generate</button>
-    </form>
-     {% if desc %}
-        <h3>Generated Descriptions:</h3>
-        <ul>
-            {% for d in desc %}
-                <li>{{ d|safe }}</li>
-            {% endfor %}
-        </ul>
-    {% endif %}
+                <label>Tone/Style (optional):</label>
+                <input type="text" name="tone" placeholder="e.g., playful, formal, persuasive">
+
+                <button type="submit">Generate</button>
+            </form>
+        </aside>
+
+        <!-- Main content -->
+        <main class="content">
+            {% if desc %}
+            <div class="card">
+                <h3>Generated Descriptions:</h3>
+                <ul>
+                    {% for d in desc %}
+                        <li>{{ d|safe }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            {% if upscale %}
+            <div class="card">
+                <h3>Generated Suggestion:</h3>
+                <ul>
+                    {% for u in upscale %}
+                        <li>{{ u|safe }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            {% if palette %}
+            <div class="card">
+                <h3>Suggested Color Palette:</h3>
+                <div class="palette">
+                    {% for color in palette %}
+                    <div class="color-box" style="background-color: {{ color }};"></div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+        </main>
+    </div>
 </body>
 </html>

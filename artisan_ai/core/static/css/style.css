@@ -1,0 +1,107 @@
+/* Base styles */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* App layout */
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    background-color: #ffffff;
+    padding: 2rem 1.5rem;
+    border-right: 1px solid #e0e0e0;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+}
+
+.app-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+/* Form inputs */
+.sidebar form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sidebar label {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.sidebar input {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.sidebar button {
+    padding: 0.8rem;
+    background-color: #7de3c1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sidebar button:hover {
+    background-color: #e33b3b;
+}
+
+/* Main content */
+.content {
+    flex: 1;
+    padding: 2rem;
+}
+
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.card ul {
+    padding-left: 1.2rem;
+}
+
+.card li {
+    margin-bottom: 0.6rem;
+    line-height: 1.4;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.palette {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* allows multiple lines if screen is narrow */
+    margin-top: 10px;
+}
+
+.color-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
